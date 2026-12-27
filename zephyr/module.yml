@@ -1,0 +1,6 @@
+name: zmk-keyboard-sidd-macropad
+build:
+  cmake: .
+  kconfig: Kconfig
+  settings:
+    board_root: .

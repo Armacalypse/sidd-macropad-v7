@@ -1,0 +1,15 @@
+#include <physical_layouts.dtsi>
+
+/ {
+    physical_layout_sidd_macropad: physical_layout_sidd_macropad {
+        compatible = "zmk,physical-layout";
+        display-name = "Sidd Macropad";
+        keys  //                     w   h    x    y     rot    rx    ry
+            = <&key_physical_attrs 100 100    0(-100)       0     0(-100)>
+            , <&key_physical_attrs 100 100  150(-100)       0   150(-100)>
+            , <&key_physical_attrs 100 100  250(-100)       0   250(-100)>
+            , <&key_physical_attrs 100 100  350(-100)       0   350(-100)>
+            , <&key_physical_attrs 100 100  175  100       0   175   100>
+            ;
+    };
+};

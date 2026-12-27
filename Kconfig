@@ -1,0 +1,23 @@
+config LAYER_BLINK
+    bool "Blink the onboard LED to show the active layer"
+    default y
+
+if LAYER_BLINK
+
+config LAYER_BLINK_PIN
+    int "GPIO port 0 pin number of the LED (nice!nano blue LED is P0.15)"
+    default 15
+
+config LAYER_BLINK_ACTIVE_LOW
+    bool "LED lights when the pin is low (turn on if the blinks look inverted)"
+    default n
+
+config LAYER_BLINK_ON_MS
+    int "How long each blink stays lit (ms)"
+    default 150
+
+config LAYER_BLINK_OFF_MS
+    int "Gap between blinks (ms)"
+    default 200
+
+endif # LAYER_BLINK
